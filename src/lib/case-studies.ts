@@ -1,5 +1,5 @@
 import { getCollection } from 'astro:content';
-import type { Post } from '../data/posts';
+import type { Post } from './posts';
 
 /** Case studies from src/content/caseStudies/, as Post cards, newest first. */
 export async function getCaseStudyPosts(): Promise<Post[]> {
@@ -11,7 +11,6 @@ export async function getCaseStudyPosts(): Promise<Post[]> {
       date: entry.data.date.toISOString().slice(0, 10),
       kind: 'Case Study',
       summary: entry.data.description,
-      tags: ['case-study'],
     }))
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }

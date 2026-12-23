@@ -23,9 +23,9 @@ Contact (`src/pages/contact.astro`) and waitlist (`src/pages/waitlist.astro`) fo
 | File | Purpose |
 |------|---------|
 | `src/data/site.ts` | Site-wide config: `openClients` controls the availability badge; set `openClients: 0` for waitlist-only mode |
-| `src/data/posts.ts` | Syndicated insights list (links back to gordonburgett.net) |
+| `src/content/posts/` | Blog posts as Markdown, listed on `/insights/`. Filename = slug, page at `/insights/<slug>/`. `draft: true` shows in dev only. Set `externalUrl` for a card that links out with no page here (`kind: Link` requires it) |
 | `src/content/packages/` | Fixed-price packages as Markdown: frontmatter (structured card data, FAQs) powers the homepage "Fixed price" rail and package landing pages. Filename = slug — keep it stable |
-| `src/content/caseStudies/` | Markdown case studies rendered via `src/pages/case-studies/[slug].astro` using Astro content collections |
+| `src/content/caseStudies/` | Markdown case studies rendered via `src/pages/case-studies/[slug].astro` and `src/layouts/Article.astro` (shared with posts) using Astro content collections |
 | `public/CNAME` | GitHub Pages custom domain (`dfwfractionalfde.com`) |
 | `public/llms.txt` | Short plain-language summary for answer engines |
 | `src/layouts/Base.astro` | Default title, description, Open Graph, and site-wide JSON-LD |

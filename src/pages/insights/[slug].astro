@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import ArticleLayout from '../../layouts/Article.astro';
+import { getPublishedPosts } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const entries = await getPublishedPosts();
+  // Entries with an externalUrl are cards only; they have no page here.
+  return entries
+    .filter((entry) => !entry.data.externalUrl)
+    .map((entry) => ({
+      params: { slug: entry.slug },
+      props: { entry },
+    }));
+}
+
+interface Props {
+  entry: CollectionEntry<'posts'>;
+}
+
+const { entry } = Astro.props;
+const { Content } = await entry.render();
+---
+
+<ArticleLayout entry={entry} eyebrow="Article">
+  <Content />
+</ArticleLayout>

@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import CaseStudyLayout from '../../layouts/CaseStudy.astro';
+import ArticleLayout from '../../layouts/Article.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('caseStudies');
@@ -19,6 +19,6 @@ const { entry } = Astro.props;
 const { Content } = await entry.render();
 ---
 
-<CaseStudyLayout entry={entry}>
+<ArticleLayout entry={entry} eyebrow="Case study">
   <Content />
-</CaseStudyLayout>
+</ArticleLayout>

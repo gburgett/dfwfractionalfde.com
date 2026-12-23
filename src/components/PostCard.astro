@@ -1,5 +1,5 @@
 ---
-import type { Post } from '../data/posts';
+import type { Post } from '../lib/posts';
 interface Props { post: Post }
 const { post } = Astro.props;
 const dateLabel = new Date(post.date + 'T00:00:00').toLocaleDateString('en-US', {

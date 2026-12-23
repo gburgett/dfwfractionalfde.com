@@ -11,6 +11,25 @@ const caseStudies = defineCollection({
   }),
 });
 
+const posts = defineCollection({
+  schema: ({ image }) => z.object({
+    title: z.string(),
+    /** Card summary on /insights/, and the post page's meta description. */
+    description: z.string(),
+    date: z.date(),
+    kind: z.enum(['Article', 'Link']).default('Article'),
+    /** Set for writing hosted elsewhere: the card links out and no page is built here. */
+    externalUrl: z.string().url().optional(),
+    hero: image().optional(),
+    heroAlt: z.string().optional(),
+    /** Drafts are visible in dev but left out of the build. */
+    draft: z.boolean().default(false),
+  }).refine((post) => post.kind !== 'Link' || post.externalUrl, {
+    message: 'Links need an externalUrl',
+    path: ['externalUrl'],
+  }),
+});
+
 const packages = defineCollection({
   schema: ({ image }) => z.object({
     /** Controls display order on the homepage rail (lower = first). */
@@ -40,4 +59,4 @@ const packages = defineCollection({
   }),
 });
 
-export const collections = { caseStudies, packages };
+export const collections = { caseStudies, posts, packages };

@@ -12,7 +12,7 @@ GitHub Pages at **https://dfwfractionalfde.com**.
 | `/how-it-works/` | The engagement model, on-site → embed → ship → maintenance |
 | `/pricing/` | Subscription, maintenance, and fixed-price project bids. No prices published |
 | `/about/` | Bio and background |
-| `/insights/` | Case studies and writing syndicated from gordonburgett.net |
+| `/insights/` | Case studies, blog posts, and links to writing elsewhere |
 | `/waitlist/` | Start an engagement, or join the waitlist when the practice is full |
 | `/contact/` | Firm fixed-price project bid request / maintenance enquiry |
 | `/thank-you/` | Post-submit confirmation (not indexed) |
@@ -57,10 +57,26 @@ Edit `src/data/site.ts`:
   flips the availability badge to "accepting new engagements".
 - `minEngagementMonths` — the stated minimum engagement (currently **6**).
 
-## Updating syndicated content
+## Writing a post
 
-Edit `src/data/posts.ts`. Each entry links back to the canonical post on
-`https://gordonburgett.net`.
+Add a Markdown file to `src/content/posts/`. The filename is the URL slug, so
+`2027-01-05-my-post.md` is published at `/insights/2027-01-05-my-post/`.
+
+```markdown
+---
+title: "My post"
+description: "One or two sentences for the card and the meta description."
+date: 2027-01-05
+draft: true
+---
+
+Body in Markdown.
+```
+
+- `draft: true` shows the post in `pnpm run dev` only. Remove it to publish.
+- `hero` and `heroAlt` add an optional image, e.g. `hero: "../../assets/photo.png"`.
+- `externalUrl` makes the card link to another site, with no page here. Add
+  `kind: Link` to list it under Links instead of Articles.
 
 ## Updating fixed-price packages
 
