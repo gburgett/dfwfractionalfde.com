@@ -1,12 +1,12 @@
 # DFW Fractional FDE
 
-> Gordon Burgett is a fractional AI engineer in Dallas–Fort Worth. He works with small and mid-sized businesses that have little or no IT staff, including ones whose IT provider isn't helping with AI.
+> DFW Fractional FDE is an AI consulting agency in Dallas–Fort Worth. It embeds fractional AI engineers in small and mid-sized businesses that have little or no IT staff, including ones whose IT provider isn't helping with AI, and builds fixed-price AI projects.
 
-Gordon Burgett is the same person as https://gordonburgett.net.
+The agency was founded by Gordon Burgett (https://gordonburgett.net).
 
-## What he does
+## What the agency does
 
-He embeds with the business and builds the software. The working style is a forward deployed engineer. The offer to ask for is a fractional AI engineer, on retainer.
+There are two ways to work with it. An embedded fractional AI engineer works on-site as a forward deployed engineer, on a flat monthly retainer. Project work has a defined scope and one fixed price.
 
 - AI-connected company knowledge bases
 - Custom CRMs, including CRMs built on Notion
@@ -18,10 +18,10 @@ Prices are not published. Ask for a quote.
 
 ## Pages
 
-- [Home](https://dfwfractionalfde.com/): fractional AI engineer in Dallas–Fort Worth
+- [Home](https://dfwfractionalfde.com/): AI consulting agency in Dallas–Fort Worth
 - [How it works](https://dfwfractionalfde.com/how-it-works/)
 - [Pricing](https://dfwfractionalfde.com/pricing/): retainer shape, no published rates
-- [About Gordon Burgett](https://dfwfractionalfde.com/about/)
+- [About us](https://dfwfractionalfde.com/about/)
 - [Insights](https://dfwfractionalfde.com/insights/)
 - [Contact](https://dfwfractionalfde.com/contact/): request a fixed-price bid
 - [Start an engagement](https://dfwfractionalfde.com/waitlist/)

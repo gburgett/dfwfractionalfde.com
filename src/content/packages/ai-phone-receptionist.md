@@ -12,7 +12,7 @@ features:
   - "You own the voice provider account and source code"
 bookingUrl: "/contact/?topic=project"
 caseStudySlug: "2026-08-28-servpro-voice-agent"
-caseStudyLinkText: "See how I built this for ServPro →"
+caseStudyLinkText: "See how we built this for ServPro →"
 tagline: "Never miss another call — without the cost of a full-time front desk hire."
 metaDescription: "A fixed-price AI phone receptionist for small businesses: answers calls 24/7, routes and takes messages better than an IVR, and escalates emergencies to a human."
 faqs:
@@ -21,7 +21,7 @@ faqs:
   - q: "What happens with urgent or emergency calls?"
     a: "Workflows are built around your business's real escalation needs. For example, one client uses this to route active water or fire damage calls straight to on-call staff instead of a queue."
   - q: "Do we own the system after it is built?"
-    a: "Yes. You own the voice provider account and the source code outright. You can make tweaks and re-run tests any time, with or without me."
+    a: "Yes. You own the voice provider account and the source code outright. You can make tweaks and re-run tests any time, with or without us."
   - q: "How much does it cost to run month to month?"
     a: "Typical usage runs around $0.07 per minute of call time through the voice provider — no software license or per-seat fee on top."
   - q: "How long does it take to go live?"

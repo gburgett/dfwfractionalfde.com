@@ -4,9 +4,9 @@ export const site = {
   domain: 'dfwfractionalfde.com',
   url: 'https://dfwfractionalfde.com',
   region: 'Dallas–Fort Worth',
-  title: 'Fractional AI Engineer in Dallas–Fort Worth',
+  title: 'Fractional AI Engineers in Dallas–Fort Worth',
   tagline:
-    "A fractional AI engineer in Dallas–Fort Worth for small and mid-sized businesses with little or no IT, including ones whose IT provider isn't helping with AI.",
+    'An AI consulting agency in Dallas–Fort Worth. We embed fractional AI engineers in small and mid-sized businesses, and build fixed-price AI projects.',
   owner: {
     name: 'Gordon Burgett',
     role: 'Director of Software Engineering',

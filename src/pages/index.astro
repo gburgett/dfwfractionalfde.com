@@ -3,8 +3,6 @@ import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { site } from '../data/site';
 import { getCaseStudyPosts } from '../lib/case-studies';
-import { Image } from 'astro:assets';
-import headshot from '../assets/headshot.jpg';
 
 // Keep the homepage rail to the 3 most recent case studies.
 const featured = (await getCaseStudyPosts()).slice(0, 3);
@@ -17,19 +15,20 @@ const full = site.openClients <= 0;
     <div class="container hero-grid">
       <div class="hero-copy">
         <p class="eyebrow eyebrow--accent hero-kicker">{site.region} · Fractional · On-site</p>
-        <h1>An AI-native software engineer, forward deployed into your business.</h1>
-        <p class="lead">I'm a fractional AI engineer in Dallas–Fort Worth for small and mid-sized businesses with little or no IT, including ones whose IT provider isn't helping with AI.</p>
+        <h1>Fractional AI engineers, embedded in your business.</h1>
+        <p class="lead">We're an AI consulting agency in Dallas–Fort Worth for small and mid-sized businesses with little or no IT, including ones whose IT provider isn't helping with AI.</p>
         <p class="lead">
           You want to integrate AI into your business.  Your team may already be using it to speed up their own workflows.
           But you feel like you're missing the best that AI has to offer: transformative capabilities executing in a governed, auditable environment.
         </p>
         <p class="lead">
-          I embed in your business, learn how you actually operate, and build that unifying AI layer for your team.
+          We embed an engineer in your business who learns how you actually operate and builds that unifying AI layer for your team.
           No vendor agenda, no demos that never deploy. 
           Just the last mile of AI transformation that has to be built, not pitched.
         </p>
         <div class="cta-row">
           <a class="btn btn--primary" href="/waitlist/">{full ? 'Join the waitlist →' : 'Start an engagement →'}</a>
+          <a class="btn btn--ghost" href="/contact/?topic=project">Get a project bid</a>
         </div>
       </div>
 
@@ -41,7 +40,7 @@ const full = site.openClients <= 0;
           <div class="math-row"><span>Hourly consulting</span><strong>Unbounded</strong></div>
           <div class="math-row math-row--accent"><span>Fractional FDE</span><strong>One flat monthly rate</strong></div>
         </div>
-        <p class="math-note">No hourly rates. I work on your problem until it's done.</p>
+        <p class="math-note">No hourly rates. We work on your problem until it's done.</p>
       </div>
     </div>
   </section>
@@ -68,33 +67,36 @@ const full = site.openClients <= 0;
         </p>
         <p>
           There's just one problem: Big tech's FDEs are working to get you locked into their stack.<br/>
-          I work for you directly: doing what is best for your team and standing by my work with a flat-rate maintenance program.
-          <a class="textlink" href="/about/">Meet your engineer →</a>
+          Ours work for you: doing what is best for your team, and standing by the work with a flat-rate maintenance program.
+          <a class="textlink" href="/about/">About the agency →</a>
         </p>
       </div>
     </div>
   </section>
 
-  <!-- Meet your engineer -->
-  <section class="section section--band">
-    <div class="container split">
-      <div>
-        <p class="eyebrow eyebrow--accent">Meet your engineer</p>
-        <a class="textlink" href={site.owner.personalSite} target="_blank" rel="noopener">gordonburgett.net ↗</a>
-      </div>
-      <div class="engineer">
-        <Image class="engineer-photo" src={headshot} alt="Gordon Burgett" widths={[200, 400]} sizes="200px" format="webp" loading="lazy" />
-        <div class="engineer-body">
-          <h2 class="serif-head">You're not hiring a firm. You're hiring me.</h2>
+  <!-- Ways to work with us -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Ways to work with us</p>
+      <h2 class="mt-0">Embed an engineer, or hand us a project</h2>
+      <div class="grid grid--2" style="margin-top:28px">
+        <div class="card way">
+          <h3>Embedded engineer</h3>
           <p>
-            I'm Gordon Burgett - fifteen-plus years building production software, and
-            leading AI workflow transformation in aerospace. Mobile apps, cloud services, and AI
-            agents for companies that needed them to actually work beyond the demo.
+            A fractional AI engineer joins your team on a flat monthly subscription. They come on-site,
+            sit in your standups, and ship every week against a roadmap you prioritize.
           </p>
+          <p class="way-fit"><strong>Best when</strong> you have more AI opportunities than people to build them.</p>
+          <a class="textlink" href="/how-it-works/">How it works →</a>
+        </div>
+        <div class="card way">
+          <h3>Project work</h3>
           <p>
-            I run this practice solo, on purpose. The person you meet in discovery is the person
-            in your standups six months later - writing the code and answering the phone.
+            You bring a defined problem. We come back with a clear scope, milestones, and one fixed
+            price, then build it and hand it over.
           </p>
+          <p class="way-fit"><strong>Best when</strong> you know what you want built, or want to try us out first.</p>
+          <a class="textlink" href="/contact/?topic=project">Request a bid →</a>
         </div>
       </div>
     </div>
@@ -108,14 +110,14 @@ const full = site.openClients <= 0;
         <a class="engagement-link" href="/pricing/">See pricing →</a>
       </div>
       <div>
-        <h2 class="engagement-head">A subscription, not a project quote</h2>
+        <h2 class="engagement-head">How an embedded engagement runs</h2>
         <div class="steps">
           <div class="step">
             <span class="step-n">01</span>
             <h3>Discovery &amp; on-site kickoff</h3>
             <p>
               3 days on site in person, anywhere in the Metroplex.
-              I learn your business, map your data flows, and identify your highest-leverage opportunities.
+              We learn your business, map your data flows, and identify your highest-leverage opportunities.
               You get a roadmap and timelines for implementation.
             </p>
           </div>
@@ -167,8 +169,8 @@ const full = site.openClients <= 0;
         <h2 class="engagement-head">{full ? 'Join the waitlist' : 'Start an engagement'}</h2>
         <p class="waitlist-lead">
           {full
-            ? "I keep the practice small to keep the work deep and the relationship real. Get on the waitlist and you'll be first to hear when a slot opens."
-            : "I keep the practice small to keep the work deep and the relationship real. Tell me about your business and I'll follow up to schedule a call."}
+            ? "We limit how many businesses we work with at once so each one gets real attention. Get on the waitlist and you'll be first to hear when a slot opens."
+            : "We limit how many businesses we work with at once so each one gets real attention. Tell us about your business and we'll follow up to schedule a call."}
         </p>
       </div>
       <div class="waitlist-actions">
@@ -228,9 +230,9 @@ const full = site.openClients <= 0;
   }
 
 
-  .engineer { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: start; }
-  .engineer-photo { width: 100%; max-width: 200px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--border); box-shadow: var(--shadow-lg); }
-  .engineer-body p { font-size: 1.02rem; }
+  .way { display: flex; flex-direction: column; }
+  .way h3 { margin-bottom: 10px; }
+  .way-fit { flex: 1; }
 
   /* Fixed navy bands — same regardless of site theme */
   .engagement, .waitlist-cta { background: var(--navy); color: var(--on-navy-text); }
@@ -265,8 +267,6 @@ const full = site.openClients <= 0;
     .split { grid-template-columns: 1fr; gap: 22px; }
     .fde { grid-template-columns: 1fr; gap: 24px; }
     .fde-figure { order: 2; }
-    .engineer { grid-template-columns: 1fr; }
-    .engineer-photo { max-width: 160px; }
     .steps { grid-template-columns: 1fr; }
     .step { border-right: none; border-bottom: 1px solid var(--on-navy-border); }
     .step:last-child { border-bottom: none; }

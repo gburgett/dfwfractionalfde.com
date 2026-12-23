@@ -7,11 +7,11 @@ const full = site.openClients <= 0;
 const phases = [
   {
     n: '01', t: 'Discovery & on-site kickoff',
-    d: '3 days on site in person, anywhere in the Metroplex. I learn how your business actually runs, map your data flows, and identify your highest-leverage AI and software opportunities. You leave with a prioritized roadmap and timelines for implementation, not a vague proposal.',
+    d: '3 days on site in person, anywhere in the Metroplex. We learn how your business actually runs, map your data flows, and identify your highest-leverage AI and software opportunities. You leave with a prioritized roadmap and timelines for implementation, not a vague proposal.',
   },
   {
     n: '02', t: 'Embed & build',
-    d: 'A flat monthly subscription. I join your standups, learn your domain, and ship production-grade AI continuously, re-prioritized with you each week. Because I\'m dedicated to your roadmap and not split across fifty tickets, context compounds quickly.',
+    d: 'A flat monthly subscription. Your engineer joins your standups, learns your domain, and ships production-grade AI continuously, re-prioritized with you each week. Because they\'re working from your roadmap and not a queue of fifty tickets, context compounds quickly.',
   },
   {
     n: '03', t: 'Ship & compound',
@@ -24,7 +24,7 @@ const phases = [
 ];
 
 const diffs = [
-  { t: 'On-site, in DFW', d: 'National subscription shops market "no meetings" and async-only. I do the opposite — in-person time across Dallas–Fort Worth is the whole point.' },
+  { t: 'On-site, in DFW', d: 'National subscription shops market "no meetings" and async-only. We do the opposite — in-person time across Dallas–Fort Worth is the whole point.' },
   { t: 'AI-native, in production', d: 'Not slideware. LLMs, agents, and ML pipelines built into systems that real people use, done precisely, not as vague "AI" hype.' },
   { t: 'One engineer, not a queue', d: 'You work directly with the engineer building your software. No account managers, no ticket triage, no work handed off to someone junior.' },
   { t: 'Flat monthly price', d: 'A predictable subscription instead of hourly billing games or six-figure project quotes. You always know what it costs.' },
@@ -37,7 +37,8 @@ const diffs = [
       <h1 style="max-width:18ch">From on-site kickoff to software in production</h1>
       <p class="lead">
         A Fractional Forward Deployed Engineer engagement is a relationship, not a transaction.
-        Here's exactly what working together looks like.
+        Here's exactly what working together looks like. Have a defined project instead?
+        <a class="textlink" href="/contact/?topic=project">Request a fixed-price bid →</a>
       </p>
     </div>
   </section>
@@ -78,8 +79,8 @@ const diffs = [
       <h2>{full ? 'Ready when a slot opens?' : 'Ready to get started?'}</h2>
       <p class="muted" style="max-width:50ch;margin:0 auto 24px">
         {full
-          ? "I'm currently full. Join the waitlist to claim the next open slot."
-          : "I'm currently accepting new engagements. Tell me about your business and I'll follow up to schedule a call."}
+          ? "We're currently full. Join the waitlist to claim the next open slot."
+          : "We're currently accepting new engagements. Tell us about your business and we'll follow up to schedule a call."}
       </p>
       <div class="cta-row" style="justify-content:center">
         <a class="btn btn--primary" href="/waitlist/">{full ? 'Join the waitlist →' : 'Start an engagement →'}</a>
@@ -90,6 +91,8 @@ const diffs = [
 </Base>
 
 <style>
+  .textlink { color: var(--brand); font-weight: 600; }
+  .textlink:hover { text-decoration: underline; }
   .timeline { display: flex; flex-direction: column; gap: 4px; }
   .phase { display: grid; grid-template-columns: 84px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--border-soft); }
   .phase:last-child { border-bottom: none; }

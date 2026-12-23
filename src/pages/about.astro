@@ -19,35 +19,27 @@ const focus = [
   { t: 'Technical Leadership', d: 'Cross-functional team leadership and mentorship, driving AI transformation in software engineering, Agile/DevOps, and technology selection.' },
 ];
 ---
-<Base title="About Gordon Burgett" description="Gordon Burgett, Director of Software Engineering and Director of HealthShare Technology Solutions. 15+ years of software engineering, now offered fractionally to DFW businesses.">
+<Base title="About us" description="DFW Fractional FDE is an AI consulting agency in Dallas–Fort Worth, founded by Gordon Burgett. We embed fractional AI engineers and build fixed-price AI projects.">
   <section class="section section--tight">
     <div class="container">
-      <div class="about-head">
-        <div>
-          <p class="eyebrow">About your engineer</p>
-          <h1>Gordon Burgett</h1>
-          <p class="lead" style="margin-top:18px">
-            Engineering leader with <strong>15+ years</strong> of software engineering expertise,
-            with experience leading AI workflow transformation at medium-sized businesses. I'm bringing that same
-            senior, AI-native capability directly to Dallas–Fort Worth businesses, fractionally
-            and on-site.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn--primary" href="/waitlist/">Work with me →</a>
-            <a class="btn btn--ghost" href={site.owner.personalSite} target="_blank" rel="noopener">gordonburgett.net ↗</a>
-          </div>
-        </div>
-        <div class="portrait">
-          <Image src={headshot} alt="Gordon Burgett" widths={[320, 640]} sizes="320px" format="webp" loading="lazy" />
-        </div>
+      <p class="eyebrow">About us</p>
+      <h1 style="max-width:20ch">An AI consulting agency that builds the software</h1>
+      <p class="lead">
+        {site.name} puts fractional AI engineers inside Dallas–Fort Worth businesses. We work
+        on-site, learn how you operate, and build AI systems your team uses every day. We also take
+        on defined projects at a fixed price.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="/waitlist/">Work with us →</a>
+        <a class="btn btn--ghost" href="/how-it-works/">How it works</a>
       </div>
     </div>
   </section>
 
   <section class="section" style="padding-top:8px">
     <div class="container">
-      <p class="eyebrow">Where I focus</p>
-      <h2 style="margin-bottom:28px">Capabilities I bring to your business</h2>
+      <p class="eyebrow">Where we focus</p>
+      <h2 style="margin-bottom:28px">Capabilities we bring to your business</h2>
       <div class="grid grid--3">
         {focus.map((f) => (
           <div class="card">
@@ -61,20 +53,42 @@ const focus = [
 
   <section class="section section--tight">
     <div class="container">
-      <div class="split">
+      <div class="about-head">
         <div>
-          <p class="eyebrow">Beyond the keyboard</p>
-          <h2>Engineering with a mission</h2>
+          <p class="eyebrow">Our founder</p>
+          <h2>Gordon Burgett</h2>
           <p>
-            In my spare time I help churches navigate the complexities of healthcare
-            cost-sharing ministries such as Christian Healthcare Ministries; that's the work behind
-            <strong>HealthShare Technology Solutions</strong>, where I build AI agents designed to
-            genuinely empower people, not just "augment" them.
+            Gordon founded {site.name} after <strong>15+ years</strong> of building production
+            software and leading AI workflow transformation at medium-sized businesses, including in
+            aerospace.
           </p>
           <p>
-            That same conviction shapes how I work with clients: technology should make real
-            people's work measurably better. I write about the craft of building software with AI
-            agents; those notes are on the <a class="textlink" href="/insights/">Insights</a> page.
+            Gordon also runs <strong>HealthShare Technology Solutions</strong>, which helps churches
+            navigate healthcare cost-sharing ministries with AI agents designed to
+            genuinely empower people, not just "augment" them.
+          </p>
+          <a class="textlink" href={site.owner.personalSite} target="_blank" rel="noopener">gordonburgett.net ↗</a>
+        </div>
+        <div class="portrait">
+          <Image src={headshot} alt="Gordon Burgett" widths={[320, 640]} sizes="320px" format="webp" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="split">
+        <div>
+          <p class="eyebrow">What we believe</p>
+          <h2>Technology should make people's work better</h2>
+          <p>
+            We judge a system by whether the people using it would miss it if it were gone. That means
+            building around how your team already works, and testing it well enough to trust.
+          </p>
+          <p>
+            We write about building software with AI agents on the
+            <a class="textlink" href="/insights/">Insights</a> page.
           </p>
         </div>
         <div>
@@ -99,8 +113,8 @@ const focus = [
       <h2>Let's build something together</h2>
       <p class="muted" style="max-width:48ch;margin:0 auto 24px">
         {full
-          ? 'Slots are limited. Join the waitlist or bring me a project to bid.'
-          : "I'm currently accepting new engagements. Tell me about your business or bring me a project to bid."}
+          ? 'Slots are limited. Join the waitlist or bring us a project to bid.'
+          : "We're currently accepting new engagements. Tell us about your business or bring us a project to bid."}
       </p>
       <div class="cta-row" style="justify-content:center">
         <a class="btn btn--primary" href="/waitlist/">{full ? 'Join the waitlist →' : 'Start an engagement →'}</a>

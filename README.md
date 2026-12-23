@@ -1,6 +1,6 @@
 # DFW Fractional FDE
 
-Marketing site for **Gordon Burgett**, a fractional AI engineer serving Dallas–Fort Worth.
+Marketing site for **DFW Fractional FDE**, an AI consulting agency serving Dallas–Fort Worth with embedded fractional AI engineers and fixed-price projects.
 Built with [Astro](https://docs.astro.build) as a fully static site and hosted on
 GitHub Pages at **https://dfwfractionalfde.com**.
 
@@ -11,7 +11,7 @@ GitHub Pages at **https://dfwfractionalfde.com**.
 | `/` | Hero, how the engagement works, fixed-price packages, case studies |
 | `/how-it-works/` | The engagement model, on-site → embed → ship → maintenance |
 | `/pricing/` | Subscription, maintenance, and fixed-price project bids. No prices published |
-| `/about/` | Bio and background |
+| `/about/` | The agency, its focus areas, and the founder |
 | `/insights/` | Case studies, blog posts, and links to writing elsewhere |
 | `/waitlist/` | Start an engagement, or join the waitlist when the practice is full |
 | `/contact/` | Firm fixed-price project bid request / maintenance enquiry |
